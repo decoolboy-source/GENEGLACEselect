@@ -53,8 +53,8 @@ Repo GitHub `decoolboy-source/GENEGLACEselect`, GitHub Pages từ nhánh `main`,
 App chạy tại `/GENEGLACEselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `GENEGLACEselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `GENEGLACEselect:`.
+- Cache tên `GENEGLACEselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `GENEGLACEselect:`.
 - File xuất dữ liệu `GENEGLACEselect_YYYYMMDD.json` (`app: "GENEGLACEselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -83,5 +83,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm bay hơi, đá v�
 
 ### 2026-11-26.1 — bản đầu `GENEGLACEselect-v1`
 
-Tách từ EEselect: chỉ dữ liệu GENEGLACE (GENEGLACE — Flake-Ice Generators F600 to F2000); khoá lưu trữ, cache,
+Tách từ EEselect: chỉ dữ liệu GENEGLACE (GENEGLACE — Flake-Ice Generators F600 to F2000); khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `GENEGLACEselect`.

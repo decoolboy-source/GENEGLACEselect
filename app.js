@@ -106,7 +106,7 @@ const REQ_TEMPLATES = {
     { key: 'targetEvapTemp', label: 'Nhiệt độ bay hơi mong muốn (°C)', prefillFrom: 'evapTemp' },
   ],
   chiller: [
-    { key: 'capacityReq', label: 'Công suất lạnh yêu cầu (kW)', prefillFrom: 'capacity' },
+    { key: 'capacityReq', label: 'Năng suất lạnh yêu cầu (kW)', prefillFrom: 'capacity' },
     { key: 'refrigerant', label: 'Môi chất lạnh', prefillFrom: 'refrigerant' },
     { key: 'evapTemp', label: 'Nhiệt độ bay hơi (°C)' },
     { key: 'waterInTemp', label: 'Nhiệt độ nước vào (°C)' },
@@ -212,8 +212,8 @@ function renderAddToCartBlock(brand, line, modelName, specPairs, prefill) {
     <div class="atc" id="${id}">
       <hr class="ui-divider">
       ${sectionTitle('clipboard-check', 'Thêm vào báo cáo để hỏi giá')}
-      ${fields.length ? `<p class="ui-label" style="margin:0 0 10px;color:var(--ui-text)">Điều kiện / yêu cầu thiết kế <span class="ui-muted" style="font-weight:400">(tuỳ chọn)</span></p>${fieldsHtml}` : ''}
-      ${field('Yêu cầu riêng / phụ kiện (tuỳ chọn)', `<textarea id="${id}-notes" class="ui-textarea" rows="2" placeholder="VD: vật liệu SUS316, kèm van tiết lưu tay, sơn phủ đặc biệt..."></textarea>`)}
+      ${fields.length ? `<p class="ui-label" style="margin:0 0 10px;color:var(--ui-text)">Điều kiện / yêu cầu thiết kế <span class="ui-muted" style="font-weight:400">(tùy chọn)</span></p>${fieldsHtml}` : ''}
+      ${field('Yêu cầu riêng / phụ kiện (tùy chọn)', `<textarea id="${id}-notes" class="ui-textarea" rows="2" placeholder="VD: vật liệu SUS316, kèm van tiết lưu tay, sơn phủ đặc biệt..."></textarea>`)}
       <div class="atc-row">
         ${field('Số lượng', `<input type="number" inputmode="numeric" id="${id}-qty" value="1" min="1" class="ui-input" />`)}
         <button type="button" id="${id}-add" class="ui-btn ui-btn-primary">${uiIcon('plus')}Thêm vào báo cáo</button>
@@ -230,7 +230,7 @@ const FIELD_LABELS = {
   capacity: 'Công suất', capacityTons: 'Sức chứa (tấn)', evapTemp: 'Nhiệt độ bay hơi (°C)',
   reducerPower: 'Công suất giảm tốc (kW)', pumpPower: 'Công suất bơm (kW)', waterPipe: 'Ống nước',
   overflowPipe: 'Ống tràn', drainPipe: 'Ống xả', netWeight: 'Trọng lượng (kg)', diameter: 'Đường kính (mm)',
-  height: 'Chiều cao (mm)', refCapacity: 'Công suất lạnh cần (kCal/h)', compressor: 'Máy nén', dims: 'Kích thước LxWxH (mm)',
+  height: 'Chiều cao (mm)', refCapacity: 'Năng suất lạnh cần (kCal/h)', compressor: 'Máy nén', dims: 'Kích thước LxWxH (mm)',
   refrigerant: 'Môi chất', type: 'Loại', length: 'Chiều dài (mm)', width: 'Chiều rộng (mm)', netWeightTons: 'Trọng lượng (tấn)',
   footprint: 'Mặt bằng (mm)', screwDiameter: 'Đường kính vít (mm)', speedRange: 'Tốc độ', lengthOptions: 'Chiều dài lựa chọn',
   powerRange: 'Dải công suất motor', farthestDistance: 'Khoảng cách xa nhất (m)', maxVertHeight: 'Độ cao đứng tối đa (m)',
@@ -611,7 +611,7 @@ function renderGeneratorLine(brand, line) {
       if (match) {
         const opPairs = [
           ['Sản lượng (T/24h)', match.prod],
-          ['Công suất lạnh cần (kW)', match.power],
+          ['Năng suất lạnh cần (kW)', match.power],
           ['Nhiệt độ ngưng tụ max (°C)', match.condMax],
           ['Nhiệt độ ngưng tụ min (°C)', match.condMin],
           ['Tốc độ quay reamer (r.p.h)', match.speed],
@@ -623,7 +623,7 @@ function renderGeneratorLine(brand, line) {
           ${alertBox('ok', `
             <div class="ui-result-label">Gần nhất · ${esc(fam.family)} · ${esc(ref)} · ${hz}</div>
             <div class="ui-result-model">${esc(match.prod)} T/24h</div>
-            <div>Công suất lạnh cần: <strong>${esc(match.power)} kW</strong></div>
+            <div>Năng suất lạnh cần: <strong>${esc(match.power)} kW</strong></div>
             <div>${match.condMax == null ? 'Ngưng tụ: catalogue không ghi giới hạn (máy cấp dịch bơm tuần hoàn)' : `Ngưng tụ max/min: ${esc(match.condMax)} / ${esc(match.condMin)} °C`}</div>
             <div>Reamer: ${esc(match.speed)} r.p.h · Dày đá: ${esc(match.thickness)} mm</div>
             <div>Bay hơi tại máy: ${esc(match.evapT)} °C</div>`)}
@@ -666,7 +666,7 @@ function cartItemRowHtml(it, idx) {
           <div class="cart-item-brand">${esc(it.brandName)} · ${esc(it.lineName)}</div>
           <div class="cart-item-model">${esc(it.model)}</div>
         </div>
-        <button type="button" class="ui-btn ui-btn-ghost ui-btn-sm ui-btn-icon" id="del-${it.id}" aria-label="Xoá" title="Xoá">${uiIcon('trash-2')}</button>
+        <button type="button" class="ui-btn ui-btn-ghost ui-btn-sm ui-btn-icon" id="del-${it.id}" aria-label="Xóa" title="Xóa">${uiIcon('trash-2')}</button>
       </div>
       ${it.reqInfo && it.reqInfo.length ? `<div class="cart-item-req">${it.reqInfo.map(([k, v]) => `<span class="ui-chip">${esc(k)}: <b>${esc(v)}</b></span>`).join('')}</div>` : ''}
       <div class="cart-item-fields">
@@ -734,7 +734,7 @@ function renderReportView() {
             <button type="button" id="dataExportBtn" class="ui-btn" style="flex:1">${uiIcon('download')}Xuất dữ liệu</button>
             <button type="button" id="dataImportBtn" class="ui-btn" style="flex:1">${uiIcon('upload')}Nhập dữ liệu</button>
           </div>
-          ${cart.length ? `<button type="button" id="clearCartBtn" class="ui-btn ui-btn-danger ui-btn-block" style="margin-top:10px">${uiIcon('trash-2')}Xoá tất cả</button>` : ''}
+          ${cart.length ? `<button type="button" id="clearCartBtn" class="ui-btn ui-btn-danger ui-btn-block" style="margin-top:10px">${uiIcon('trash-2')}Xóa tất cả</button>` : ''}
         </div>
       </aside>
     </div>`;
@@ -770,7 +770,7 @@ function renderReportView() {
 
   if (cart.length) {
     document.getElementById('clearCartBtn').addEventListener('click', () => {
-      if (confirm('Xoá toàn bộ danh sách thiết bị trong báo cáo?')) { clearCart(); renderReportView(); }
+      if (confirm('Xóa toàn bộ danh sách thiết bị trong báo cáo?')) { clearCart(); renderReportView(); }
     });
     document.getElementById('exportCsvBtn').addEventListener('click', () => exportCsv(cart, project, terms));
     document.getElementById('exportPrintBtn').addEventListener('click', () => exportPrintPreview(cart, project, terms));

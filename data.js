@@ -1617,7 +1617,7 @@ const DATABASE = {
        }
       }
      ],
-     "nh3Note": "Bảng NH3 (R717) tính từ đường cong vận hành trong phần mềm chọn máy Genelog 2021 của GENEGLACE, nước cấp 15 °C, công suất lạnh 5 kW cho mỗi T/24h. Với mỗi sản lượng chọn tốc độ dao cạo cho đá dày nhất không quá 2,3 mm; catalogue có thể chọn tốc độ khác. Máy NH3 cấp dịch bằng bơm tuần hoàn; catalogue không ghi giới hạn nhiệt độ ngưng tụ (cột Cond để trống). Đã đối chiếu với catalogue F600/F800/F900 SBF NH3: nhiệt độ bay hơi lệch ≤ 0,3 °C."
+     "nh3Note": "Bảng NH3 (R717) tính từ đường cong vận hành trong phần mềm chọn máy Genelog 2021 của GENEGLACE, nước cấp 15 °C, năng suất lạnh 5 kW cho mỗi T/24h. Với mỗi sản lượng chọn tốc độ dao cạo cho đá dày nhất không quá 2,3 mm; catalogue có thể chọn tốc độ khác. Máy NH3 cấp dịch bằng bơm tuần hoàn; catalogue không ghi giới hạn nhiệt độ ngưng tụ (cột Cond để trống). Đã đối chiếu với catalogue F600/F800/F900 SBF NH3: nhiệt độ bay hơi lệch ≤ 0,3 °C."
     }
    ]
   }
