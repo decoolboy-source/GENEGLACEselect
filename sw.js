@@ -3,7 +3,7 @@
 // so returning users pick up the new version.
 // Cache Storage dùng chung cả origin decoolboy-source.github.io: chỉ xóa cache của chính app này.
 const CACHE_PREFIX = 'GENEGLACEselect-';
-const CACHE_NAME = CACHE_PREFIX + 'v4';
+const CACHE_NAME = CACHE_PREFIX + 'v5';
 const ASSETS = [
   './',
   './index.html',

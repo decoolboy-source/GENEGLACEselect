@@ -5,7 +5,7 @@
 // Giao diện dùng bộ chung nasa-ui.css + icons.js (giống ECselect / MCselect).
 // ============================================================================
 
-const BUILD_VERSION = '2026-12-09.1';
+const BUILD_VERSION = '1.0.0';
 
 const root = document.getElementById('app');
 
@@ -1023,7 +1023,7 @@ function exportWord(cart, project, terms) {
 // ---------------------------------------------------------------------------
 uiIconsMount();
 wireShell();
-document.getElementById('buildVersion').textContent = 'build ' + BUILD_VERSION;
+document.getElementById('buildVersion').textContent = "Ver " + BUILD_VERSION;
 render();
 
 if ('serviceWorker' in navigator) {
