@@ -62,6 +62,15 @@ Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUIL
 
 ## Lịch sử phiên bản
 
+### 1.1.0 — thêm môi chất NH3 cho máy tạo đá vảy (10/12/2026)
+
+- Bảng thông số vận hành NH3 (R717) 50/60 Hz cho F600, F800, F900, F2000, tính từ đường cong
+  trong phần mềm chọn máy Genelog 2021 của hãng (nước cấp 15 °C, 5 kW mỗi T/24h, chọn tốc độ dao
+  cạo cho đá dày nhất ≤ 2,3 mm). Đối chiếu catalogue F600/F800/F900 SBF NH3: lệch ≤ 0,3 °C.
+- Phiên bản SBF NH3 của F600/F800/F900 cập nhật theo catalogue: kích thước, trọng lượng, lượng nạp,
+  MWP 18,5 bar, ống hút / cấp lỏng, cấp dịch bơm tuần hoàn.
+- Tài liệu gốc: Drive `Web_TaiLieu\05_TaiLieu_App\GENEGLACEselect\` (không đưa lên repo).
+
 ### 1.0.0 — phát hành chính thức lần đầu (10/12/2026)
 
 Đánh số lại phiên bản. Các bản trước ghi theo ngày (`YYYY-MM-DD.n`); từ bản này dùng `1.x.y`:

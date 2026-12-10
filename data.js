@@ -60,13 +60,17 @@ const DATABASE = {
         {
          "code": "SBF NH3",
          "netWeight": 850,
-         "length": 1050,
+         "length": 1100,
          "width": 1050,
          "height": 1800,
          "volume": 90,
-         "mwp": 15,
+         "mwp": 18.5,
          "chargeR22R404a": 60,
-         "chargeNH3": 40
+         "chargeNH3": 40,
+         "suction": "DN 80",
+         "liquidIn": "2\"",
+         "feed": "Cấp dịch bằng bơm tuần hoàn, tỉ lệ tuần hoàn 4–5; van tiết lưu và van an toàn ngoài phạm vi cung cấp",
+         "source": "Catalogue GENEGLACE TEC-GU-F 600 SBF NH3 (01/2017)"
         }
        ],
        "opParams": {
@@ -268,6 +272,120 @@ const DATABASE = {
            "evapT": -23
           }
          ]
+        },
+        "NH3": {
+         "f50": [
+          {
+           "prod": 9,
+           "power": 45,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.1,
+           "evapT": -18.0
+          },
+          {
+           "prod": 10,
+           "power": 50,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.3,
+           "evapT": -21.0
+          },
+          {
+           "prod": 11,
+           "power": 55,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.0,
+           "evapT": -21.5
+          },
+          {
+           "prod": 12,
+           "power": 60,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.2,
+           "evapT": -24.0
+          },
+          {
+           "prod": 13,
+           "power": 65,
+           "condMax": null,
+           "condMin": null,
+           "speed": 112,
+           "thickness": 2.0,
+           "evapT": -25.5
+          },
+          {
+           "prod": 14,
+           "power": 70,
+           "condMax": null,
+           "condMin": null,
+           "speed": 132,
+           "thickness": 1.8,
+           "evapT": -25.5
+          }
+         ],
+         "f60": [
+          {
+           "prod": 9,
+           "power": 45,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.1,
+           "evapT": -18.0
+          },
+          {
+           "prod": 10,
+           "power": 50,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.3,
+           "evapT": -21.0
+          },
+          {
+           "prod": 11,
+           "power": 55,
+           "condMax": null,
+           "condMin": null,
+           "speed": 89,
+           "thickness": 2.1,
+           "evapT": -22.0
+          },
+          {
+           "prod": 12,
+           "power": 60,
+           "condMax": null,
+           "condMin": null,
+           "speed": 89,
+           "thickness": 2.3,
+           "evapT": -24.5
+          },
+          {
+           "prod": 13,
+           "power": 65,
+           "condMax": null,
+           "condMin": null,
+           "speed": 113,
+           "thickness": 2.0,
+           "evapT": -25.5
+          },
+          {
+           "prod": 14,
+           "power": 70,
+           "condMax": null,
+           "condMin": null,
+           "speed": 135,
+           "thickness": 1.7,
+           "evapT": -25.0
+          }
+         ]
         }
        }
       },
@@ -320,14 +438,18 @@ const DATABASE = {
         },
         {
          "code": "SBF NH3",
-         "netWeight": 2300,
-         "length": 1300,
-         "width": 1300,
+         "netWeight": 2200,
+         "length": 1340,
+         "width": 1340,
          "height": 2750,
          "volume": 190,
-         "mwp": 15,
+         "mwp": 18.5,
          "chargeR22R404a": 125,
-         "chargeNH3": 85
+         "chargeNH3": 85,
+         "suction": "DN 150",
+         "liquidIn": "DN 80",
+         "feed": "Cấp dịch bằng bơm tuần hoàn, tỉ lệ tuần hoàn 4–5; van tiết lưu và van an toàn ngoài phạm vi cung cấp",
+         "source": "Catalogue GENEGLACE TEC-GU-F 800 SBF NH3 (01/2021)"
         }
        ],
        "opParams": {
@@ -529,6 +651,174 @@ const DATABASE = {
            "evapT": -21
           }
          ]
+        },
+        "NH3": {
+         "f50": [
+          {
+           "prod": 13,
+           "power": 65,
+           "condMax": null,
+           "condMin": null,
+           "speed": 62,
+           "thickness": 2.1,
+           "evapT": -17.0
+          },
+          {
+           "prod": 14,
+           "power": 70,
+           "condMax": null,
+           "condMin": null,
+           "speed": 62,
+           "thickness": 2.2,
+           "evapT": -19.0
+          },
+          {
+           "prod": 15,
+           "power": 75,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 1.9,
+           "evapT": -19.0
+          },
+          {
+           "prod": 16,
+           "power": 80,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.0,
+           "evapT": -20.5
+          },
+          {
+           "prod": 17,
+           "power": 85,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.2,
+           "evapT": -22.5
+          },
+          {
+           "prod": 18,
+           "power": 90,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 1.9,
+           "evapT": -22.5
+          },
+          {
+           "prod": 19,
+           "power": 95,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.0,
+           "evapT": -24.0
+          },
+          {
+           "prod": 20,
+           "power": 100,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.1,
+           "evapT": -26.0
+          },
+          {
+           "prod": 21,
+           "power": 105,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.2,
+           "evapT": -28.0
+          }
+         ],
+         "f60": [
+          {
+           "prod": 13,
+           "power": 65,
+           "condMax": null,
+           "condMin": null,
+           "speed": 60,
+           "thickness": 2.1,
+           "evapT": -17.5
+          },
+          {
+           "prod": 14,
+           "power": 70,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 1.9,
+           "evapT": -18.0
+          },
+          {
+           "prod": 15,
+           "power": 75,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.0,
+           "evapT": -19.5
+          },
+          {
+           "prod": 16,
+           "power": 80,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.1,
+           "evapT": -21.0
+          },
+          {
+           "prod": 17,
+           "power": 85,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.3,
+           "evapT": -23.0
+          },
+          {
+           "prod": 18,
+           "power": 90,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 1.9,
+           "evapT": -22.5
+          },
+          {
+           "prod": 19,
+           "power": 95,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.0,
+           "evapT": -24.0
+          },
+          {
+           "prod": 20,
+           "power": 100,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.1,
+           "evapT": -26.0
+          },
+          {
+           "prod": 21,
+           "power": 105,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.2,
+           "evapT": -28.0
+          }
+         ]
         }
        }
       },
@@ -571,13 +861,17 @@ const DATABASE = {
         {
          "code": "SBF NH3",
          "netWeight": 2800,
-         "length": 1700,
-         "width": 1660,
+         "length": 1600,
+         "width": 1600,
          "height": 2750,
          "volume": 260,
-         "mwp": 15,
+         "mwp": 18.5,
          "chargeR22R404a": 145,
-         "chargeNH3": 100
+         "chargeNH3": 100,
+         "suction": "DN 150",
+         "liquidIn": "DN 80",
+         "feed": "Cấp dịch bằng bơm tuần hoàn, tỉ lệ tuần hoàn 4–5; van tiết lưu và van an toàn ngoài phạm vi cung cấp",
+         "source": "Catalogue GENEGLACE TEC-GU-F 900 SBF NH3 (01/2017)"
         }
        ],
        "opParams": {
@@ -777,6 +1071,156 @@ const DATABASE = {
            "speed": 93,
            "thickness": 1.9,
            "evapT": -21.5
+          }
+         ]
+        },
+        "NH3": {
+         "f50": [
+          {
+           "prod": 17,
+           "power": 85,
+           "condMax": null,
+           "condMin": null,
+           "speed": 62,
+           "thickness": 2.1,
+           "evapT": -17.5
+          },
+          {
+           "prod": 19,
+           "power": 95,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 1.9,
+           "evapT": -17.5
+          },
+          {
+           "prod": 21,
+           "power": 105,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.0,
+           "evapT": -19.5
+          },
+          {
+           "prod": 23,
+           "power": 115,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.2,
+           "evapT": -21.5
+          },
+          {
+           "prod": 25,
+           "power": 125,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.0,
+           "evapT": -23.0
+          },
+          {
+           "prod": 27,
+           "power": 135,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.2,
+           "evapT": -26.0
+          },
+          {
+           "prod": 29,
+           "power": 145,
+           "condMax": null,
+           "condMin": null,
+           "speed": 122,
+           "thickness": 1.8,
+           "evapT": -25.0
+          },
+          {
+           "prod": 31,
+           "power": 155,
+           "condMax": null,
+           "condMin": null,
+           "speed": 130,
+           "thickness": 1.7,
+           "evapT": -27.0
+          }
+         ],
+         "f60": [
+          {
+           "prod": 17,
+           "power": 85,
+           "condMax": null,
+           "condMin": null,
+           "speed": 60,
+           "thickness": 2.1,
+           "evapT": -17.5
+          },
+          {
+           "prod": 19,
+           "power": 95,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 1.9,
+           "evapT": -18.0
+          },
+          {
+           "prod": 21,
+           "power": 105,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.1,
+           "evapT": -19.5
+          },
+          {
+           "prod": 23,
+           "power": 115,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 1.9,
+           "evapT": -20.5
+          },
+          {
+           "prod": 25,
+           "power": 125,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.0,
+           "evapT": -23.0
+          },
+          {
+           "prod": 27,
+           "power": 135,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.2,
+           "evapT": -26.0
+          },
+          {
+           "prod": 29,
+           "power": 145,
+           "condMax": null,
+           "condMin": null,
+           "speed": 117,
+           "thickness": 1.8,
+           "evapT": -26.5
+          },
+          {
+           "prod": 31,
+           "power": 155,
+           "condMax": null,
+           "condMin": null,
+           "speed": 130,
+           "thickness": 1.7,
+           "evapT": -27.0
           }
          ]
         }
@@ -1019,10 +1463,161 @@ const DATABASE = {
            "evapT": -24.5
           }
          ]
+        },
+        "NH3": {
+         "f50": [
+          {
+           "prod": 26,
+           "power": 130,
+           "condMax": null,
+           "condMin": null,
+           "speed": 62,
+           "thickness": 2.1,
+           "evapT": -18.0
+          },
+          {
+           "prod": 29,
+           "power": 145,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 1.9,
+           "evapT": -18.5
+          },
+          {
+           "prod": 32,
+           "power": 160,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.1,
+           "evapT": -20.5
+          },
+          {
+           "prod": 35,
+           "power": 175,
+           "condMax": null,
+           "condMin": null,
+           "speed": 77,
+           "thickness": 2.3,
+           "evapT": -23.5
+          },
+          {
+           "prod": 38,
+           "power": 190,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.1,
+           "evapT": -24.5
+          },
+          {
+           "prod": 41,
+           "power": 205,
+           "condMax": null,
+           "condMin": null,
+           "speed": 109,
+           "thickness": 1.9,
+           "evapT": -26.0
+          },
+          {
+           "prod": 44,
+           "power": 220,
+           "condMax": null,
+           "condMin": null,
+           "speed": 122,
+           "thickness": 1.8,
+           "evapT": -27.5
+          },
+          {
+           "prod": 47,
+           "power": 235,
+           "condMax": null,
+           "condMin": null,
+           "speed": 139,
+           "thickness": 1.6,
+           "evapT": -27.5
+          }
+         ],
+         "f60": [
+          {
+           "prod": 26,
+           "power": 130,
+           "condMax": null,
+           "condMin": null,
+           "speed": 60,
+           "thickness": 2.2,
+           "evapT": -18.0
+          },
+          {
+           "prod": 29,
+           "power": 145,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.0,
+           "evapT": -18.5
+          },
+          {
+           "prod": 32,
+           "power": 160,
+           "condMax": null,
+           "condMin": null,
+           "speed": 74,
+           "thickness": 2.2,
+           "evapT": -20.5
+          },
+          {
+           "prod": 35,
+           "power": 175,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 1.9,
+           "evapT": -21.5
+          },
+          {
+           "prod": 38,
+           "power": 190,
+           "condMax": null,
+           "condMin": null,
+           "speed": 93,
+           "thickness": 2.1,
+           "evapT": -24.5
+          },
+          {
+           "prod": 41,
+           "power": 205,
+           "condMax": null,
+           "condMin": null,
+           "speed": 111,
+           "thickness": 1.9,
+           "evapT": -26.0
+          },
+          {
+           "prod": 44,
+           "power": 220,
+           "condMax": null,
+           "condMin": null,
+           "speed": 130,
+           "thickness": 1.7,
+           "evapT": -25.5
+          },
+          {
+           "prod": 47,
+           "power": 235,
+           "condMax": null,
+           "condMin": null,
+           "speed": 147,
+           "thickness": 1.5,
+           "evapT": -26.0
+          }
+         ]
         }
        }
       }
-     ]
+     ],
+     "nh3Note": "Bảng NH3 (R717) tính từ đường cong vận hành trong phần mềm chọn máy Genelog 2021 của GENEGLACE, nước cấp 15 °C, công suất lạnh 5 kW cho mỗi T/24h. Với mỗi sản lượng chọn tốc độ dao cạo cho đá dày nhất không quá 2,3 mm; catalogue có thể chọn tốc độ khác. Máy NH3 cấp dịch bằng bơm tuần hoàn; catalogue không ghi giới hạn nhiệt độ ngưng tụ (cột Cond để trống). Đã đối chiếu với catalogue F600/F800/F900 SBF NH3: nhiệt độ bay hơi lệch ≤ 0,3 °C."
     }
    ]
   }

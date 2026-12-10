@@ -5,7 +5,7 @@
 // Giao diện dùng bộ chung nasa-ui.css + icons.js (giống ECselect / MCselect).
 // ============================================================================
 
-const BUILD_VERSION = '1.0.0';
+const BUILD_VERSION = '1.1.0';
 
 const root = document.getElementById('app');
 
@@ -518,7 +518,7 @@ function renderGeneratorLine(brand, line) {
         <div class="ui-panel ui-panel-accent">
           ${sectionTitle('search', 'Tra thông số vận hành')}
           ${field('Dòng máy', '<select id="famSelect" class="ui-select"></select>')}
-          ${field('Môi chất lạnh', `<select id="refSelect" class="ui-select"><option value="R22">R22</option><option value="R404a">R404a</option></select>`)}
+          ${field('Môi chất lạnh', `<select id="refSelect" class="ui-select"><option value="R22">R22</option><option value="R404a">R404a</option><option value="NH3">NH3 (R717)</option></select>`)}
           ${field('Tần số', `<select id="freqSelect" class="ui-select"><option value="f50">50 Hz</option><option value="f60">60 Hz</option></select>`)}
           ${field('Công suất mong muốn (T/24h)', '<input class="ui-input" type="number" inputmode="decimal" id="prodInput" step="any" placeholder="20" />')}
           <button type="button" id="findOpBtn" class="ui-btn ui-btn-primary ui-btn-block">${uiIcon('calculator')}Tra thông số</button>
@@ -568,6 +568,8 @@ function renderGeneratorLine(brand, line) {
       ['Nạp môi chất R22/R404a (kg)', v.chargeR22R404a],
       ['Nạp môi chất NH3 (kg)', v.chargeNH3],
     ];
+    if (v.suction) dimsPairs.push(['Ống hút / cấp lỏng', `${v.suction} / ${v.liquidIn}`]);
+    if (v.feed) dimsPairs.push(['Cấp dịch', v.feed]);
     document.getElementById('dimsBox').innerHTML = `
       <div class="ui-spec-grid">
         ${specTile('Trọng lượng tịnh', `${esc(v.netWeight)} kg`, 'weight')}
@@ -576,7 +578,9 @@ function renderGeneratorLine(brand, line) {
         ${specTile('MWP', `${esc(v.mwp)} bar`, 'gauge')}
         ${specTile('Nạp môi chất R22/R404a', `${esc(v.chargeR22R404a)} kg`, 'droplets')}
         ${specTile('Nạp môi chất NH3', `${esc(v.chargeNH3)} kg`, 'snowflake')}
+        ${v.suction ? specTile('Ống hút / cấp lỏng', `${esc(v.suction)} / ${esc(v.liquidIn)}`, 'workflow') : ''}
       </div>
+      ${v.feed ? `<p class="ui-muted">${esc(v.feed)}.${v.source ? ` Nguồn: ${esc(v.source)}.` : ''}</p>` : ''}
       ${renderAddToCartBlock(brand, line, `${fam.family} ${v.code}`, dimsPairs, {})}`;
   }
   famSelect.addEventListener('change', () => { refreshVariants(); doOpFind(); });
@@ -620,7 +624,7 @@ function renderGeneratorLine(brand, line) {
             <div class="ui-result-label">Gần nhất · ${esc(fam.family)} · ${esc(ref)} · ${hz}</div>
             <div class="ui-result-model">${esc(match.prod)} T/24h</div>
             <div>Công suất lạnh cần: <strong>${esc(match.power)} kW</strong></div>
-            <div>Ngưng tụ max/min: ${esc(match.condMax)} / ${esc(match.condMin)} °C</div>
+            <div>${match.condMax == null ? 'Ngưng tụ: catalogue không ghi giới hạn (máy cấp dịch bơm tuần hoàn)' : `Ngưng tụ max/min: ${esc(match.condMax)} / ${esc(match.condMin)} °C`}</div>
             <div>Reamer: ${esc(match.speed)} r.p.h · Dày đá: ${esc(match.thickness)} mm</div>
             <div>Bay hơi tại máy: ${esc(match.evapT)} °C</div>`)}
           ${renderAddToCartBlock(brand, line, `${fam.family} — ${match.prod} T/24h (${ref}, ${hz})`, opPairs, prefill)}`;
@@ -637,6 +641,7 @@ function renderGeneratorLine(brand, line) {
       html += `<tr${hl}><td><strong>${esc(r.prod)}</strong></td><td class="ui-num">${esc(r.power)}</td><td class="ui-num">${esc(r.condMax)}</td><td class="ui-num">${esc(r.condMin)}</td><td class="ui-num">${esc(r.speed)}</td><td class="ui-num">${esc(r.thickness)}</td><td class="ui-num">${esc(r.evapT)}</td></tr>`;
     });
     html += '</tbody></table>';
+    if (ref === 'NH3' && line.nh3Note) html += `<p class="ui-muted" style="margin-top:8px">${esc(line.nh3Note)}</p>`;
     opTableWrap.innerHTML = html;
   }
 
