@@ -5,7 +5,7 @@
 // Giao diện dùng bộ chung nasa-ui.css + icons.js (giống ECselect / MCselect).
 // ============================================================================
 
-const BUILD_VERSION = '1.1.0';
+const BUILD_VERSION = '1.0.0';
 
 const root = document.getElementById('app');
 
