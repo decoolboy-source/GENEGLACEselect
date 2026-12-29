@@ -3,10 +3,11 @@
 // so returning users pick up the new version.
 // Cache Storage dùng chung cả origin decoolboy-source.github.io: chỉ xóa cache của chính app này.
 const CACHE_PREFIX = 'GENEGLACEselect-';
-const CACHE_NAME = CACHE_PREFIX + 'v7';
+const CACHE_NAME = CACHE_PREFIX + 'v8';
 const ASSETS = [
   './',
   './index.html',
+  './pro-suite.css',
   './nasa-ui.css',
   './nasa-ui.js',
   './fonts/bvp-vi-400.woff2',
@@ -30,7 +31,7 @@ const ASSETS = [
 
 // Core app-logic files: always try the network first so updates are picked
 // up immediately when online; fall back to cache when offline.
-const NETWORK_FIRST = ['/app.js', '/data.js', '/style.css', '/nasa-ui.css', '/nasa-ui.js', '/icons.js', '/index.html'];
+const NETWORK_FIRST = ['/app.js', '/data.js', '/style.css', '/pro-suite.css', '/nasa-ui.css', '/nasa-ui.js', '/icons.js', '/index.html'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
